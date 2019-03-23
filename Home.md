@@ -65,4 +65,5 @@ Here is my device info:
 
 
 ***
-Hope it helps. plz let other to know your devices info if its working for you too.
+Hope it helps.
+plz let other to know your devices info if its working for you too. (open issue for this purpose)
